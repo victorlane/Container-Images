@@ -59,7 +59,7 @@ RUN make install
 RUN ln -sf /usr/local/bin/python3 /usr/local/bin/python \
   && ln -sf /usr/local/bin/pip3 /usr/local/bin/pip
 
-FRO ubuntu:24.04
+FROM ubuntu:24.04
 
 RUN apt-get update && apt-get install -y \
   libffi8 \
